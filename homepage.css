@@ -1,0 +1,366 @@
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: radial-gradient(
+      circle at 20% 30%,
+      rgba(255, 0, 150, 0.8) 30%,
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(0, 200, 255, 0.8) 30%,
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 40% 80%,
+      rgba(0, 255, 150, 0.8) 30%,
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 70% 70%,
+      rgba(255, 200, 0, 0.8) 30%,
+      transparent 30%
+    );
+}
+
+.box {
+  font-family: "Molle", cursive;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1300%;
+  display: flex;
+  color: #f5f5f5;
+  align-self: center;
+  margin-top: 150px;
+}
+
+.w {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 800ms ease-out forwards;
+}
+.e1 {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 800ms ease-out forwards;
+  animation-delay:50ms;
+}
+.l {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 800ms ease-out forwards;
+  animation-delay:100ms;
+}
+.c {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 800ms ease-out forwards;
+  animation-delay:150ms;
+}
+.o {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 800ms ease-out forwards;
+  animation-delay:200ms;
+}
+.m {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 800ms ease-out forwards;
+  animation-delay:250ms;
+}
+.e2 {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 800ms ease-out forwards;
+  animation-delay:300ms;
+}
+
+.dark-toggle {
+  position: fixed;
+  top: 15px;
+  right: 310px;
+  z-index: 2000;
+}
+
+.dark-toggle input {
+  display: none;
+}
+
+.toggle-label {
+  display: inline-block;
+  width: 45px;
+  height: 25px;
+  background: #ccc;
+  border-radius: 25px;
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle-slider {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 21px;
+  height: 21px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#darkmode-toggle:checked + .toggle-label {
+  background: #333;
+}
+
+#darkmode-toggle:checked + .toggle-label .toggle-slider {
+  transform: translateX(20px);
+  background: #f1f1f1;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.w:hover {
+    transition-duration: 1s;
+    font-size: 150%;
+}
+
+.e1:hover {
+    transition-duration: 1s;
+    font-size: 150%;
+}
+
+.l:hover {
+    transition-duration: 1s;
+    font-size: 150%;
+}
+.c:hover {
+    transition-duration: 1s;
+    font-size: 150%;
+}
+.o:hover {
+    transition-duration: 1s;
+    font-size: 150%;
+}
+.m:hover {
+    transition-duration: 1s;
+    font-size: 150%;
+}
+.e2:hover {
+  transition-duration: 1s;
+    font-size: 150%;
+}
+
+@media screen and (max-width:667px) {
+  body {
+    width:667px;
+  }
+  .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:896px) {
+    body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:844px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:932px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:915px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:740px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:915px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:1024px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:1180px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:1366px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:1368px) {
+      body {
+    width:px;
+  }
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:720px) {
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:882px) {
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:1280px) {
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:914px) {
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:600px) {
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+@media screen and (max-width:800px) {
+    .box {
+    margin: 400px;
+    font-size: 120px;
+  }
+}
+
+.dark-toggle {
+  position: absolute;
+  top: 15px;
+  right: 310px;
+  z-index: 2000;
+}
+
+.dark-toggle input {
+  display: none;
+}
+
+.toggle-label {
+  display: inline-block;
+  width: 45px;
+  height: 25px;
+  background: #ccc;
+  border-radius: 25px;
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle-slider {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 21px;
+  height: 21px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#darkmode-toggle:checked + .toggle-label {
+  background: #333;
+}
+
+#darkmode-toggle:checked + .toggle-label .toggle-slider {
+  transform: translateX(20px);
+  background: #f1f1f1;
+}
+
+.modal-content {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+

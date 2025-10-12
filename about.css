@@ -1,0 +1,164 @@
+.body {
+  background-color: rgba(255, 255, 255, 0.2);
+  width: 1000px;
+  padding: 50px;
+  margin: auto;
+  margin-bottom: 200px;
+  animation: appear 7000ms forwards ease-out;
+}
+
+.footer {
+  background-color: white;
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 0;
+  position: fixed;
+  background-origin: 0;
+  bottom: 0;
+}
+
+.socials {
+  display: flex;
+  justify-content: space-evenly;
+  width: 200px;
+}
+
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: radial-gradient(
+      circle at 20% 30%,
+      rgba(255, 0, 150, 0.8) 20%,
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(0, 200, 255, 0.8) 20%,
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 40% 80%,
+      rgba(0, 255, 150, 0.8) 20%,
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 70% 90%,
+      rgba(255, 200, 0, 0.8) 20%,
+      transparent 30%
+    );
+  animation: blur 3000ms forwards ease-out;
+}
+
+@keyframes blur {
+  from {
+    filter: blur(0px);
+  }
+  to {
+    filter: blur(80px);
+  }
+}
+
+@media screen and (max-width: 667px) {
+  .body {
+    width: 667px;
+    height: 2100px;
+    font-size: 30px;
+  }
+  .whole {
+    width: 600px;
+  }
+  .body h1 {
+    font-size: 100px;
+  }
+  .body h3 {
+    font-size: 45px;
+  }
+  .navbar {
+    width: 667px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .body {
+    width: 667px;
+    height: 2100px;
+    font-size: 30px;
+  }
+  .whole {
+    width: 600px;
+  }
+  .body h1 {
+    font-size: 100px;
+  }
+  .body h3 {
+    font-size: 45px;
+  }
+}
+
+@media screen and (max-width: 882px) {
+  .body {
+    width: 882px;
+    height: 2100px;
+    font-size: 30px;
+  }
+  .whole {
+    width: 600px;
+  }
+  .body h1 {
+    font-size: 100px;
+  }
+  .body h3 {
+    font-size: 45px;
+  }
+  .navbar {
+    width: 882px;
+  }
+}
+
+.dark-toggle {
+  position: absolute;
+  top: 15px;
+  right: 310px;
+  z-index: 2000;
+}
+
+.dark-toggle input {
+  display: none;
+}
+
+.toggle-label {
+  display: inline-block;
+  width: 45px;
+  height: 25px;
+  background: #ccc;
+  border-radius: 25px;
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle-slider {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 21px;
+  height: 21px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#darkmode-toggle:checked + .toggle-label {
+  background: #333;
+}
+
+#darkmode-toggle:checked + .toggle-label .toggle-slider {
+  transform: translateX(20px);
+  background: #f1f1f1;
+}

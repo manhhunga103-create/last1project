@@ -1,0 +1,181 @@
+.btn1 {
+  background-color: #d0d71b !important;
+  width: 300px !important;
+  height: 60px !important;
+}
+
+.pfp {
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  margin-top: 30px;
+}
+
+.btn-group1 {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 300px;
+}
+
+.demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.body {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.pfp {
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  position: absolute;
+}
+
+.btn-group2 {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 300px;
+}
+
+.btn-group3 {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 300px;
+}
+
+.btn2 {
+  background-color: #efa25a !important;
+  width: 300px !important;
+  height: 60px !important;
+}
+
+.btn3 {
+  background-color: lavender !important;
+  width: 300px !important;
+  height: 60px !important;
+}
+
+.pfp2 {
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  margin-top: 30px;
+}
+
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: radial-gradient(
+      circle at 20% 30%,
+      rgba(255, 0, 150, 0.8) 30%,
+      transparent 31%
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(0, 200, 255, 0.8) 30%,
+      transparent 31%
+    ),
+    radial-gradient(
+      circle at 40% 80%,
+      rgba(0, 255, 150, 0.8) 30%,
+      transparent 31%
+    ),
+    radial-gradient(
+      circle at 70% 90%,
+      rgba(255, 200, 0, 0.8) 30%,
+      transparent 31%
+    );
+  animation: blur 3000ms forwards ease-out;
+}
+
+.body {
+  margin-top: 40px;
+}
+@media screen and (max-width: 667px) {
+  .body {
+    flex-direction: column;
+  }
+
+  .demo {
+    margin-bottom: 30px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .body {
+    flex-direction: column;
+  }
+  .demo {
+    margin-bottom: 40px;
+  }
+}
+
+.dark-toggle {
+  position: absolute;
+  top: 15px;
+  right: 310px;
+  z-index: 2000;
+}
+
+.dark-toggle input {
+  display: none;
+}
+
+.toggle-label {
+  display: inline-block;
+  width: 45px;
+  height: 25px;
+  background: #ccc;
+  border-radius: 25px;
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle-slider {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 21px;
+  height: 21px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#darkmode-toggle:checked + .toggle-label {
+  background: #333;
+}
+
+#darkmode-toggle:checked + .toggle-label .toggle-slider {
+  transform: translateX(20px);
+  background: #f1f1f1;
+}
+
+.carousel-inner {
+  margin: auto;
+  width: 600px;
+}
+
+.carousel {
+  width: 600px;
+  margin: auto;
+}
